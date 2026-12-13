@@ -154,13 +154,12 @@ screen say(who, what):
         yalign 1.0
         xsize 1810
         ysize 270
+        padding (54, 30)
         background Solid("#211A2BEF")
 
         vbox:
             xfill True
             yfill True
-            xpadding 54
-            ypadding 30
             spacing 16
 
             if who:
