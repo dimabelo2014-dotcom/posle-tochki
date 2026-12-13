@@ -25,6 +25,20 @@
 | `grandma_kitchen.jpg` | Тёплая кухня бабушки |
 | `open_notebook.jpg` | Чистая страница блокнота |
 
+## Дополнительные фоны для школьной практики
+
+- school_gate.jpg — вход в школу весной.
+- school_corridor.jpg — школьный коридор.
+- school_classroom.jpg — светлый класс с партами и рисунками.
+- school_yard.jpg — школьный двор на перемене.
+- staff_room.jpg — учительская.
+- counselor_office.jpg — спокойный кабинет школьного психолога.
+- class_circle.jpg — класс, подготовленный для общего обсуждения.
+- school_library.jpg — библиотека после уроков.
+- evening_bus.jpg — вечерний автобус.
+- home_evening.jpg — комната Аси вечером.
+- lecture_room_sunset.jpg — аудитория на закате для финальной сцены.
+
 ## Ася
 
 Папка: `game/images/characters/asya/`
