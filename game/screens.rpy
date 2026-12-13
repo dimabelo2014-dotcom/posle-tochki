@@ -3,6 +3,8 @@
 
 default quick_menu = True
 
+define config.overlay_screens += [ "quick_menu" ]
+
 define gui.dialogue_font = "DejaVuSans.ttf"
 define gui.interface_text_font = "DejaVuSans.ttf"
 
@@ -173,7 +175,6 @@ screen say(who, what):
                 size 29
                 color "#FFF7FB"
                 line_spacing 7
-                layout "tex"
 
 # Окно выбора.
 screen choice(items):
