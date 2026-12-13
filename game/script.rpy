@@ -6,6 +6,22 @@ define a = Character("Ася", color="#E9A5C4")
 define grandma = Character("Бабушка", color="#D9B58F")
 define lera = Character("Лера", color="#D5A5C8")
 define denis = Character("Денис", color="#AABAD4")
+
+define clerk = Character("Сотрудница приёмной комиссии", color="#C9B2DB")
+define manager = Character("Старшая смены", color="#D9B58F")
+
+default research_done = False
+default admissions_visit = False
+default chose_preparation = False
+default asked_about_support = False
+
+image bg bedroom_morning = Solid("#76647D")
+image bg library = Solid("#695E78")
+image bg admissions_office = Solid("#786C83")
+image bg campus_hall = Solid("#625A70")
+image bg bus_morning = Solid("#87758A")
+image bg small_room_evening = Solid("#594D67")
+image bg bakery_shift = Solid("#8A6F70")
 define teacher = Character("Преподаватель", color="#C8B2DC")
 
 # Решения игрока сохраняются и будут влиять на будущие главы.
