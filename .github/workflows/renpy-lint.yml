@@ -1,0 +1,41 @@
+name: Ren'Py script check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    name: Check Ren'Py scripts
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Install system libraries
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libgl1 libx11-6 libxext6 libxrender1 libxrandr2 libxcursor1 libxinerama1 libxi6 libasound2t64 libpulse0
+
+      - name: Download Ren'Py SDK
+        run: |
+          curl --fail --location --retry 3 \
+            https://www.renpy.org/dl/8.6.2/renpy-8.6.2-sdk.tar.bz2 \
+            --output /tmp/renpy-sdk.tar.bz2
+          mkdir -p /tmp/renpy-sdk
+          tar -xjf /tmp/renpy-sdk.tar.bz2 -C /tmp/renpy-sdk --strip-components=1
+          chmod +x /tmp/renpy-sdk/renpy.sh
+
+      - name: Compile and lint project
+        env:
+          SDL_VIDEODRIVER: dummy
+          SDL_AUDIODRIVER: dummy
+        run: |
+          /tmp/renpy-sdk/renpy.sh "$GITHUB_WORKSPACE" compile
+          /tmp/renpy-sdk/renpy.sh "$GITHUB_WORKSPACE" lint --error-code
