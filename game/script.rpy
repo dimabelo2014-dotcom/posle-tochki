@@ -9,11 +9,16 @@ define denis = Character("Денис", color="#AABAD4")
 
 define clerk = Character("Сотрудница приёмной комиссии", color="#C9B2DB")
 define manager = Character("Старшая смены", color="#D9B58F")
+define mira = Character("Мира", color="#C5B5E4")
+define curator = Character("Марина Сергеевна", color="#B7C7DA")
 
 default research_done = False
 default admissions_visit = False
 default chose_preparation = False
 default asked_about_support = False
+default has_new_friend = False
+default joined_group = False
+default spoke_in_class = False
 
 image bg bedroom_morning = Solid("#76647D")
 image bg library = Solid("#695E78")
@@ -22,6 +27,11 @@ image bg campus_hall = Solid("#625A70")
 image bg bus_morning = Solid("#87758A")
 image bg small_room_evening = Solid("#594D67")
 image bg bakery_shift = Solid("#8A6F70")
+image bg new_university_gate = Solid("#776B86")
+image bg classroom_morning = Solid("#6B657B")
+image bg campus_cafe = Solid("#8A788C")
+image bg library_evening = Solid("#5C526D")
+image bg lecture_room_sunset = Solid("#65556F")
 define teacher = Character("Преподаватель", color="#C8B2DC")
 
 # Решения игрока сохраняются и будут влиять на будущие главы.
